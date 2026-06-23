@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 6px;
+}
+
+.card {
+    width: 200px;
+    height: 260px;
+    border: 1px solid #bbb;
+    top: 20px;
+    margin: 5px auto;
+    position: relative;
+    border-radius: 10px;
+}
+.card img {
+    width: 200px;
+    /* margin-top: 10px; */
+}
+.number {
+    background-color: red;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    align-content: center;
+    position: absolute;
+    top: -10px;
+    right: -8px;
+}
+.name {
+    text-align: center;
+    padding: 13px;
+    color: black;
+}
+.card .close {
+    color: grey;
+    position: absolute;
+    left: 5px;
+    text-shadow: 1px 1px 4px;
+}
